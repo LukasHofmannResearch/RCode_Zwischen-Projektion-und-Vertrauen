@@ -27,7 +27,7 @@ Die ESS Daten sind unter dem im Beitrag angegebenen Link frei zugänglich.
 ### Reproduktion
 
 - Die Datensäte müssen entsprechend der oben aufgeführten Erwartungen importiert werden
-- Die libraries dplyr, corrplot, modelsummary, tidyr, ggplot2, ggforce, Hmisc, effectsize, gt, lmtest, sandwich und optional writexl (für den Export der bereinigten Daten) werden erwartet.
+- Die libraries dplyr, modelsummary, tidyr, Hmisc, effectsize, lmtest, sandwich und optional writexl (für den Export der bereinigten Daten) werden erwartet.
 
 ### Zitation
 
